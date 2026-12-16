@@ -1,0 +1,7 @@
+{
+  "name": "cocina-con-lu",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

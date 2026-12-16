@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Cocina con Lu — Recetas Rápidas en 20 Minutos</title>
+<meta name="description" content="+200 recetas rápidas para dejar de repetir los mismos platos y variar las comidas de la semana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FFF6E3; --creme-dark:#EEE3C8; --marrom:#5A3522; --marrom-light:#7A5040;
+  --laranja:#FF6B4A; --laranja-dark:#E04D2A; --verde:#1E6B35; --verde-light:#2A8A45;
+  --cinza:#6B7280; --amarelo:#F5C518;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+#plan{scroll-margin-top:30px}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--creme);color:var(--marrom);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;display:block}
+.wrap{max-width:480px;margin:0 auto;padding:0 22px}
+.topbar{background:linear-gradient(90deg,var(--laranja-dark),var(--laranja));color:#fff;text-align:center;font-weight:800;font-size:13px;letter-spacing:.04em;padding:12px 16px;text-transform:uppercase;max-width:480px;margin:0 auto}
+.hero{padding:38px 0 8px;text-align:center}
+h1{font-family:'Playfair Display',serif;font-weight:900;color:var(--laranja);font-size:clamp(32px,8.6vw,42px);line-height:1.18;margin-bottom:26px}
+.pills{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.pill{background:linear-gradient(180deg,var(--verde-light),var(--verde));color:#fff;font-weight:700;font-size:14.5px;border-radius:14px;padding:15px 8px;box-shadow:0 6px 18px rgba(30,107,53,.28)}
+.hero-img{border-radius:24px;overflow:hidden;box-shadow:0 14px 40px rgba(90,53,34,.18);background:#FFF9EC}
+.hero-img img{mix-blend-mode:multiply}
+.sub{font-size:17.5px;line-height:1.55;font-weight:600;color:#4b3a30;margin:26px 2px;text-align:center}
+.sub b{color:var(--laranja)}
+.social{background:#FFF9EC;border-radius:24px;box-shadow:0 6px 28px rgba(90,53,34,.12);text-align:center;padding:24px 20px 26px;margin-bottom:56px}
+.social img{width:62%;margin:0 auto 10px;border-radius:10px}
+.social .num{color:var(--laranja);font-size:31px;font-weight:900}
+.social p{font-weight:700;font-size:15.5px;line-height:1.45;margin:4px 0 10px}
+.stars{color:var(--amarelo);font-size:24px;letter-spacing:4px}
+.brown{background:var(--marrom);color:#fff;padding:52px 0 56px}
+.brown .wrap{padding:0 22px}
+h2{font-size:29px;font-weight:900;line-height:1.25;text-align:center}
+.brown .lead{color:#E8D9C8;font-style:italic;font-weight:600;text-align:center;margin:14px 0 28px;line-height:1.5;font-size:16px}
+.video{border-radius:18px;overflow:hidden;background:#000;aspect-ratio:9/14;max-height:640px;width:100%}
+.video iframe,.video video{width:100%;height:100%;border:none;display:block;object-fit:cover}
+.note{border:1px solid rgba(255,255,255,.28);border-left:4px solid var(--laranja);border-radius:16px;background:rgba(255,255,255,.06);padding:24px 22px;text-align:center;line-height:1.6;font-size:16.5px;margin:32px 0 26px}
+.note b{color:var(--laranja)}
+.note p+p{margin-top:14px}
+.cta{display:block;text-align:center;background:linear-gradient(180deg,var(--verde-light),var(--verde));color:#fff;text-decoration:none;font-weight:900;font-size:17px;letter-spacing:.02em;border-radius:16px;padding:20px 16px;box-shadow:0 10px 26px rgba(30,107,53,.35);min-height:44px}
+.cta:active{transform:scale(.985)}
+section{padding:56px 0}
+h2.dark{color:var(--marrom);text-transform:uppercase;font-size:26px;margin-bottom:64px}
+.card{background:var(--laranja);color:#fff;border-radius:26px;text-align:center;padding:58px 26px 34px;position:relative;margin-bottom:58px;box-shadow:0 12px 30px rgba(255,107,74,.3)}
+.card .icon{position:absolute;top:-46px;left:50%;transform:translateX(-50%);width:96px;height:96px;border-radius:50%;background:#fff;border:5px solid #FFF6E3;overflow:hidden;box-shadow:0 6px 18px rgba(90,53,34,.18)}
+.card .icon img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:22px;font-weight:900;line-height:1.3;margin-bottom:14px}
+.card p{font-size:16px;line-height:1.6;font-weight:500}
+.wave{height:34px;background:var(--creme);border-radius:0 0 50% 50%/0 0 100% 100%}
+.access-card{background:#FFF9EC;color:var(--marrom);border-radius:26px;padding:26px 22px 30px;margin-top:30px}
+.access-card img{mix-blend-mode:multiply;border-radius:14px}
+.access-card h3{text-align:center;font-size:27px;font-weight:900;margin:18px 0 8px}
+.check{list-style:none}
+.check li{padding:13px 2px;border-bottom:1px solid var(--creme-dark);font-size:16.5px;font-weight:600;display:flex;gap:12px;align-items:center}
+.check li::before{content:"✓";flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:900}
+.more{text-align:center;color:var(--cinza);font-style:italic;font-weight:700;margin-top:18px}
+.bonos-head{text-align:center;margin:64px 0 34px}
+.bonos-head .small{letter-spacing:.22em;font-size:13px;color:#E8D9C8;font-weight:700}
+.bonos-head .mid{font-size:21px;font-weight:800;margin:8px 0 4px}
+.bonos-head .big{font-size:46px;font-weight:900;line-height:1.08}
+.bono{background:#fff;color:var(--marrom);border-radius:26px;overflow:hidden;margin-bottom:30px;text-align:center;padding-bottom:30px}
+.bono .imgbox{background:#FFF9EC;padding:14px 30px 0}
+.bono .imgbox img{mix-blend-mode:multiply}
+.bono .tag{background:var(--laranja);color:#fff;font-weight:900;font-size:14px;letter-spacing:.05em;border-radius:999px;padding:11px;margin:18px 18px 18px}
+.bono h3{font-size:21px;font-weight:900;padding:0 20px 14px;border-bottom:1px solid var(--creme-dark);margin:0 20px}
+.bono p{color:#5b6472;font-size:15.5px;line-height:1.6;padding:16px 24px 14px;font-weight:500}
+.bono .de{color:var(--marrom-light);font-weight:700}
+.bono .de s{text-decoration-thickness:2px}
+.bono .gratis{color:var(--verde);font-size:23px;font-weight:900}
+.testi-videos h2{color:var(--marrom);margin-bottom:30px}
+.testi-videos h2 span{color:var(--laranja)}
+.vimeo{position:relative;aspect-ratio:9/16;max-height:620px;border-radius:18px;overflow:hidden;background:#000;margin-bottom:24px}
+.vimeo iframe,.vimeo video{position:absolute;inset:0;width:100%;height:100%;border:none;object-fit:cover}
+.elige{text-align:center;font-size:21px;font-weight:700;line-height:1.45;margin:44px 0 30px}
+.elige b{font-weight:900}
+.elige .arrow{display:block;font-size:26px;margin-top:8px}
+.plan{background:#fff;border-radius:26px;padding:30px 24px 32px;box-shadow:0 10px 34px rgba(90,53,34,.14);text-align:center;margin-bottom:26px}
+.plan h3{font-size:24px;font-weight:900;letter-spacing:.03em;margin-bottom:18px}
+.plan img{mix-blend-mode:multiply;border-radius:14px;margin-bottom:10px}
+.plan .check{text-align:left}
+.plan .todo{text-align:left;font-weight:800;margin:10px 0 4px}
+.de2{margin-top:22px;color:var(--marrom-light);font-weight:700}
+.oferta{color:var(--laranja-dark);font-weight:800;margin-top:6px}
+.precio{font-size:52px;font-weight:900;color:var(--verde);line-height:1.1;margin:4px 0 20px}
+.precio small{font-size:26px}
+.seguro{margin-top:20px;display:grid;gap:9px;font-weight:700;font-size:15px;color:#4b3a30}
+.mas-completa{text-align:center;font-size:19px;font-weight:800;margin:40px 0 22px;line-height:1.5}
+.recomendado{display:inline-block;background:var(--laranja);color:#fff;font-weight:900;border-radius:999px;padding:9px 22px;font-size:15px;margin-bottom:14px}
+.plan.completo{border:3px solid var(--laranja)}
+.plan .extra{font-size:16px;line-height:1.6;margin:20px 0 4px;font-weight:600}
+.plan .extra b{color:var(--laranja-dark)}
+.galeria h2{color:var(--marrom)}
+.galeria .lead2{text-align:center;color:var(--cinza);font-weight:700;margin:12px 0 30px;font-size:17px}
+.chat{background:#0b141a;border-radius:20px;padding:20px 16px;margin-bottom:22px;color:#e9edef;font-size:15px;line-height:1.45;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.bubble{background:#1f2c34;border-radius:12px;padding:11px 13px;margin-bottom:9px;max-width:88%}
+.bubble .hora{float:right;color:#8696a0;font-size:11.5px;margin:8px 0 0 12px}
+.bubble.verde{background:#005c4b;margin-left:auto}
+.chat img{border-radius:12px;margin-bottom:9px;max-width:82%}
+.chat img.full{max-width:100%}
+.comentarios{background:#121212}
+.comentarios h4{text-align:center;font-size:17px;margin-bottom:20px;color:#fff}
+.coment{display:flex;gap:12px;margin-bottom:22px}
+.avatar{flex:0 0 40px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900}
+.coment .user{font-weight:800;color:#fff;font-size:14px}
+.coment .user span{color:#a8a8a8;font-weight:500}
+.coment p{margin:3px 0 6px}
+.coment .acciones{color:#a8a8a8;font-size:13px;display:flex;gap:18px}
+.garantia{text-align:center}
+.garantia .sello{display:inline-block;background:var(--verde);color:#fff;font-weight:900;border-radius:999px;padding:10px 24px;margin-bottom:18px}
+.garantia h2{color:var(--marrom);font-size:34px}
+.garantia>p{font-size:17px;line-height:1.6;margin:18px 0 30px;font-weight:600}
+.g-grid{display:grid;gap:16px;margin-bottom:34px;text-align:left}
+.g-item{background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 6px 20px rgba(90,53,34,.1)}
+.g-item b{font-size:18px;color:var(--verde)}
+.g-item p{color:#5b6472;font-weight:600;margin-top:4px}
+.autora{text-align:center}
+.autora img{border-radius:26px;margin-bottom:26px;box-shadow:0 14px 36px rgba(90,53,34,.18)}
+.autora h2{color:var(--marrom);font-size:26px}
+.autora h2 span{color:var(--laranja)}
+.autora p{font-size:16.5px;line-height:1.65;font-weight:600;color:#4b3a30;margin-top:18px;text-align:left}
+.faq h2{color:var(--marrom);margin-bottom:30px}
+details{background:#fff;border-radius:16px;margin-bottom:12px;box-shadow:0 4px 16px rgba(90,53,34,.08);overflow:hidden}
+summary{cursor:pointer;font-weight:800;font-size:16.5px;padding:19px 20px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"▼";color:var(--laranja);font-size:13px;flex:0 0 auto}
+details[open ] summary::after{content:"▲"}
+details p{padding:0 20px 20px;line-height:1.65;color:#4b3a30;font-weight:500}
+.final{padding-bottom:20px}
+footer{background:var(--marrom);color:#E8D9C8;text-align:center;padding:38px 22px 46px;font-size:13.5px;line-height:1.65}
+footer p+p{margin-top:14px}
+footer .copy{color:#fff;font-weight:800;font-size:15px}
+
+/* ── ANIMAÇÕES IGUAIS À PÁGINA ORIGINAL ── */
+html,body{overflow-x:clip}
+section,.brown,header{overflow-x:clip}
+.progress-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--laranja),var(--amarelo));width:0%;z-index:9999;transition:width .1s linear;border-radius:0 2px 2px 0;will-change:width}
+.topbar{animation:urgBg 3s ease-in-out infinite;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+@keyframes urgBg{0%,100%{background:var(--laranja)}50%{background:#E04D2A}}
+.urgencia-dot{width:7px;height:7px;background:rgba(255,255,255,.7);border-radius:50%;animation:pulseDot 1.6s ease-in-out infinite;flex-shrink:0}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.4)}}
+.anim-fade-up{opacity:0;transform:translateY(40px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.anim-fade-up.visible{opacity:1;transform:translateY(0)}
+.anim-scale{opacity:0;transform:scale(.92);transition:opacity .6s cubic-bezier(.34,1.56,.64,1),transform .6s cubic-bezier(.34,1.56,.64,1)}
+.anim-scale.visible{opacity:1;transform:scale(1)}
+.anim-left{opacity:0;transform:translateX(-36px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+.anim-left.visible{opacity:1;transform:translateX(0)}
+.anim-right{opacity:0;transform:translateX(36px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+.anim-right.visible{opacity:1;transform:translateX(0)}
+.anim-zoom{opacity:0;transform:scale(.85) translateY(20px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+.anim-zoom.visible{opacity:1;transform:scale(1) translateY(0)}
+.delay-1{transition-delay:.08s}.delay-2{transition-delay:.16s}.delay-3{transition-delay:.24s}
+.delay-4{transition-delay:.32s}.delay-5{transition-delay:.40s}.delay-6{transition-delay:.48s}.delay-7{transition-delay:.56s}
+.btn-shimmer{position:relative;overflow:hidden}
+.btn-shimmer::before{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(105deg,transparent 20%,rgba(255,255,255,.25) 50%,transparent 80%);animation:shimmer 2.4s ease-in-out infinite;z-index:1;pointer-events:none}
+@keyframes shimmer{0%{left:-100%}100%{left:160%}}
+.btn-pulse{animation:btnPulse 2.8s ease-in-out infinite}
+@keyframes btnPulse{0%,100%{box-shadow:0 4px 18px rgba(30,107,53,.32)}50%{box-shadow:0 6px 32px rgba(30,107,53,.55),0 0 0 8px rgba(30,107,53,.10)}}
+.card{transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 44px rgba(255,107,74,.38)}
+.bono{transition:transform .25s ease,box-shadow .25s ease}
+.bono:hover{transform:translateY(-5px) scale(1.01);box-shadow:0 14px 40px rgba(0,0,0,.28)}
+details{transition:transform .2s ease,box-shadow .2s ease}
+details:hover{transform:translateX(4px);box-shadow:0 4px 18px rgba(90,53,34,.12)}
+.g-item{transition:transform .3s ease}
+.g-item:hover{transform:translateY(-3px)}
+.plan.completo{animation:recGlow 3.2s ease-in-out infinite;position:relative;margin-top:26px}
+@keyframes recGlow{0%,100%{box-shadow:0 10px 40px rgba(255,107,74,.22)}50%{box-shadow:0 10px 54px rgba(255,107,74,.48)}}
+.recomendado{position:absolute;top:-18px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;animation:badgeFloat 2.2s ease-in-out infinite;z-index:3}
+@keyframes badgeFloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-5px)}}
+.arrow-bounce{display:inline-block;color:var(--laranja);animation:arrowBounce 1.3s ease-in-out infinite}
+@keyframes arrowBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+.check li{transition:background .18s ease;border-radius:8px}
+.check li:hover{background:rgba(90,53,34,.035)}
+body.anim-ready .check:not(.animated) li::before{transform:scale(0)}
+.check li::before{transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+.check.animated li:nth-child(1)::before{transition-delay:0s}
+.check.animated li:nth-child(2)::before{transition-delay:.07s}
+.check.animated li:nth-child(3)::before{transition-delay:.14s}
+.check.animated li:nth-child(4)::before{transition-delay:.21s}
+.check.animated li:nth-child(5)::before{transition-delay:.28s}
+.check.animated li:nth-child(6)::before{transition-delay:.35s}
+.check.animated li:nth-child(7)::before{transition-delay:.42s}
+.check.animated li:nth-child(8)::before{transition-delay:.49s}
+.check.animated li:nth-child(9)::before{transition-delay:.56s}
+.check.animated li:nth-child(10)::before{transition-delay:.63s}
+.check.animated li:nth-child(11)::before{transition-delay:.70s}
+.check.animated li:nth-child(12)::before{transition-delay:.77s}
+.check.animated li:nth-child(13)::before{transition-delay:.84s}
+
+body .anim-fade-up{transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+body .anim-scale{transition:opacity .6s cubic-bezier(.34,1.56,.64,1),transform .6s cubic-bezier(.34,1.56,.64,1)}
+body .anim-left,body .anim-right{transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+body .anim-zoom{transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .anim-fade-up,.anim-scale,.anim-left,.anim-right,.anim-zoom{opacity:1!important;transform:none!important}
+  body.anim-ready .check:not(.animated) li::before{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="progress-bar" id="progressBar"></div>
+
+<div class="topbar"><span class="urgencia-dot"></span><span>⚡ Oferta especial disponible solo hasta el <span id="fecha">mañana</span></span><span class="urgencia-dot"></span></div>
+
+<header class="wrap hero">
+  <h1>+200 recetas rápidas para que dejes de repetir los mismos platos y varíes las comidas de la semana</h1>
+  <div class="pills">
+    <div class="pill">🍽️ +200 Recetas</div>
+    <div class="pill">⏱️ Listo en 20 min</div>
+    <div class="pill">📅 Menús Listos</div>
+    <div class="pill">♾️ Acceso de por Vida</div>
+  </div>
+  <div class="hero-img"><img src="assets/asset-01.webp" alt="Cocina con Lu — recetas rápidas"></div>
+  <p class="sub">Accede a <b>recetas simples, menús listos, listas de compras</b> y el paso a paso de cada receta para preparar comidas ricas en pocos minutos, incluso después de un día cansador.</p>
+  <div class="social">
+    <img src="assets/asset-02.jpg" alt="Clientas de Cocina con Lu">
+    <div class="num">+17.800 personas</div>
+    <p>ya dejaron de repetir los mismos platos<br>y volvieron a disfrutar cocinar</p>
+    <div class="stars">★★★★★</div>
+  </div>
+</header>
+
+<div class="brown">
+  <div class="wrap">
+    <h2>Esto es lo que vas a encontrar dentro de Cocina con Lu</h2>
+    <p class="lead">Recetas organizadas, fáciles de seguir y listas para que las pongas en la mesa hoy mismo.</p>
+    <div class="note">
+      <p>No empiezas desde cero. Solo abres, eliges la receta del día y sigues el <b>paso a paso</b>.</p>
+      <p><b>Cocina con Lu</b> fue creado para mamás que trabajan fuera y necesitan una solución rápida, rica y sin complicaciones.</p>
+    </div>
+    <a class="cta" href="#plan">QUIERO MIS RECETAS AHORA</a>
+  </div>
+</div>
+
+<section class="wrap">
+  <h2 class="dark">Cocina con Lu es ideal para ti que:</h2>
+
+  <div class="card">
+    <div class="icon"><img src="assets/asset-03.jpg" alt=""></div>
+    <h3>Para ti que llegas agotada y te bloqueas a la hora de decidir la cena</h3>
+    <p>Trabajas todo el día y todavía tienes que resolver qué poner en la mesa. Con Cocina con Lu, esa decisión ya viene prácticamente lista para ti.</p>
+  </div>
+  <div class="card">
+    <div class="icon"><img src="assets/asset-04.jpg" alt=""></div>
+    <h3>Pones la cena en la mesa en menos de 20 minutos</h3>
+    <p>Recetas creadas especialmente para mamás con una rutina intensa. Rápido, rico y sin complicaciones.</p>
+  </div>
+  <div class="card">
+    <div class="icon"><img src="assets/asset-05.jpg" alt=""></div>
+    <h3>Planificas las comidas de la semana sin estrés</h3>
+    <p>Menús listos para toda la semana. Defines todo de una vez y dejas de improvisar todos los días.</p>
+  </div>
+  <div class="card">
+    <div class="icon"><img src="assets/asset-06.jpg" alt=""></div>
+    <h3>Impresionas a la familia sin pasar horas en la cocina</h3>
+    <p>Platos sabrosos y variados que reciben elogios, hechos con ingredientes simples que ya tienes en casa.</p>
+  </div>
+  <div class="card">
+    <div class="icon"><img src="assets/asset-07.jpg" alt=""></div>
+    <h3>Recuperas el placer de cocinar</h3>
+    <p>Cuando tienes recetas ricas y fáciles a mano, cocinar deja de ser una obligación y se convierte en un momento tuyo.</p>
+  </div>
+
+  <a class="cta" href="#plan">QUIERO EMPEZAR HOY</a>
+</section>
+
+<div class="brown" style="padding-top:0">
+  <div class="wave"></div>
+  <div class="wrap">
+    <h2 style="text-transform:uppercase;font-size:24px;margin-top:26px">Recibirás acceso inmediato a:</h2>
+    <div class="access-card">
+      <img src="assets/asset-08.webp" alt="Cocina con Lu">
+      <h3>Cocina con Lu</h3>
+      <ul class="check">
+        <li>+200 Recetas Deliciosas</li>
+        <li>Paso a Paso Detallado de Cada Receta</li>
+        <li>Lista de Compras Lista</li>
+        <li>Menús Listos para la Semana</li>
+        <li>Resuelve tus dudas por WhatsApp con Lurdes</li>
+        <li>Acceso de por Vida</li>
+      </ul>
+      <p class="more">Y mucho más…</p>
+    </div>
+
+    <div class="bonos-head">
+      <div class="small">ESTO NO ES TODO</div>
+      <div class="mid">también recibirás…</div>
+      <div class="big">7 BONOS<br>EXCLUSIVOS</div>
+    </div>
+
+    <div class="bono">
+      <div class="imgbox"><img src="assets/asset-09.webp" alt="Bono 1"></div>
+      <div class="tag">🔥 #1 — ¡BONO DE HOY!</div>
+      <h3>+170 Recetas Saludables y Fáciles</h3>
+      <p>Platos nutritivos y ricos para variar el menú sin renunciar al sabor y sin pasar horas en la cocina.</p>
+      <div class="gratis">→ GRATIS hoy</div>
+    </div>
+    <div class="bono">
+      <div class="imgbox"><img src="assets/asset-10.webp" alt="Bono 2"></div>
+      <div class="tag">🔥 #2 — ¡BONO DE HOY!</div>
+      <h3>+70 Recetas Increíbles para Air Fryer</h3>
+      <p>Recetas rápidas y crocantes para aprovechar todo lo que tu Air Fryer puede ofrecerte en el día a día.</p>
+      <div class="gratis">→ GRATIS hoy</div>
+    </div>
+    <div class="bono">
+      <div class="imgbox"><img src="assets/asset-11.webp" alt="Bono 3"></div>
+      <div class="tag">🔥 #3 — ¡BONO DE HOY!</div>
+      <h3>Consejos de Conservación y Congelamiento</h3>
+      <p>Aprende a conservar y congelar de la manera correcta. Menos desperdicio y comida rica siempre a mano cuando la necesites.</p>
+      <div class="gratis">→ GRATIS hoy</div>
+    </div>
+    <div class="bono">
+      <div class="imgbox"><img src="assets/asset-12.webp" alt="Bono 4"></div>
+      <div class="tag">🔥 #4 — ¡BONO DE HOY!</div>
+      <h3>Desayuno Rico y Rápido</h3>
+      <p>Recetas prácticas y sabrosas para empezar bien el día, sin tener que despertarte más temprano ni complicar la preparación.</p>
+      <div class="gratis">→ GRATIS hoy</div>
+    </div>
+    <div class="bono">
+      <div class="imgbox"><img src="assets/asset-13.webp" alt="Bono 5"></div>
+      <div class="tag">🔥 #5 — ¡BONO DE HOY!</div>
+      <h3>Ensaladas en Frasco: Frescas y Ricas</h3>
+      <p>Prepara tus ensaladas con anticipación, déjalas en la heladera y ten comidas livianas, coloridas y listas para los próximos días.</p>
+      <div class="gratis">→ GRATIS hoy</div>
+    </div>
+    <div class="bono">
+      <div class="imgbox"><img src="assets/asset-14.webp" alt="Bono 6"></div>
+      <div class="tag">🔥 #6 — ¡BONO DE HOY!</div>
+      <h3>Recetas de Viandas para Congelar</h3>
+      <p>Cocina una vez y ten comidas listas y ricas para varios días. Más practicidad y menos tiempo en la cocina cada semana.</p>
+      <div class="gratis">→ GRATIS hoy</div>
+    </div>
+    <div class="bono">
+      <div class="imgbox"><img src="assets/asset-15.webp" alt="Bono 7"></div>
+      <div class="tag">🔥 #7 — ¡BONO DE HOY!</div>
+      <h3>Meriendas Rápidas para el Día a Día</h3>
+      <p>Recetas prácticas de meriendas ricas para que la familia pique entre comidas sin culpa.</p>
+      <div class="gratis">→ GRATIS hoy</div>
+    </div>
+  </div>
+</div>
+
+<section class="wrap testi-videos">
+  <h2>Mira lo que están diciendo sobre <span>Cocina con Lu</span>!</h2>
+  <div class="vimeo"><video controls playsinline preload="metadata" poster="assets/asset-16.jpg" src="assets/asset-17.mp4" title="Testimonio 1"></video></div>
+  <div class="vimeo"><video controls playsinline preload="metadata" poster="assets/asset-18.jpg" src="assets/asset-19.mp4" title="Testimonio 2"></video></div>
+
+  <p class="elige">Todo esto en <b>un único plan</b>, por un solo pago:<span class="arrow arrow-bounce">↓</span></p>
+
+  <div class="plan completo" id="plan">
+    <span class="recomendado">🔥 Acceso completo + 7 bonos</span>
+    <h3>PLAN COMPLETO</h3>
+    <img src="assets/asset-20.webp" alt="Cocina con Lu — Plan Completo">
+    <p class="todo">Todo lo que recibes:</p>
+    <ul class="check">
+      <li>+200 Recetas Deliciosas</li>
+      <li>Paso a Paso Detallado de Cada Receta</li>
+      <li>Lista de Compras Lista</li>
+      <li>Menús Listos para la Semana</li>
+      <li>Resuelve tus dudas por WhatsApp con Lurdes</li>
+      <li>Acceso de por Vida</li>
+      <li>eBook: +170 Recetas Saludables y Fáciles</li>
+      <li>+70 Recetas para Air Fryer</li>
+      <li>Consejos de Conservación y Congelamiento</li>
+      <li>Desayuno Rico y Rápido</li>
+      <li>Ensaladas en Frasco: Frescas y Ricas</li>
+      <li>Recetas de Viandas para Congelar</li>
+      <li>Meriendas Rápidas para el Día a Día</li>
+    </ul>
+    <p class="extra">Las recetas, los menús listos, las listas de compras y los <b>7 bonos exclusivos</b>, todo incluido en un único plan para planificar, preparar y variar las comidas de toda la semana.</p>
+    <div class="oferta">Oferta especial de hoy · pago único</div>
+    <div class="precio">US$ 12</div>
+    <a class="cta btn-shimmer btn-pulse" href="https://pay.hotmart.com/G109005493M?off=wd6eaakv&checkoutMode=10&bid=1797431182834">QUIERO EL PLAN COMPLETO AHORA</a>
+    <div class="seguro">
+      <span>✅ Compra 100% segura</span>
+      <span>⚡ Acceso inmediato después del pago</span>
+      <span>🛡️ 30 días de garantía incondicional</span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap galeria" style="padding-top:10px">
+  <h2>Más de 17.800 personas ya transformaron la rutina en la cocina</h2>
+  <p class="lead2">Mira lo que están diciendo</p>
+
+  <div class="chat">
+    <div class="bubble">Lu, vi a las chicas mandando algunos comentarios y quise mandar el mío también ❤️<span class="hora">18:58</span></div>
+    <div class="bubble">Esta semana hice ese pollo cremoso, ¡y quedó increíble!<span class="hora">18:58</span></div>
+    <div class="bubble">El sábado ya voy a repetir la receta<span class="hora">18:58</span></div>
+    <img src="assets/asset-21.jpg" alt="Pollo cremoso hecho por una clienta">
+  </div>
+
+  <div class="chat comentarios">
+    <h4>Comentarios</h4>
+    <div class="coment"><div class="avatar" style="background:#c2185b">E</div><div>
+      <div class="user">elenemariana <span>24 sem · ❤️ por la autora</span></div>
+      <p>Gracias. Realmente lo recibí. Todo perfecto. Tenía miedo porque ya había recibido otras estafas.</p>
+      <div class="acciones"><span>Responder</span><span>Ver traducción</span><span>❤️ 6</span></div>
+    </div></div>
+    <div class="coment"><div class="avatar" style="background:#6a1b9a">J</div><div>
+      <div class="user">jesspachecoo <span>14 sem · ❤️ por la autora</span></div>
+      <p>Chicas, pueden comprar, ¡¡¡AMEEEEEEI!!! 😍</p>
+      <div class="acciones"><span>Responder</span><span>Ocultar</span><span>❤️ 5</span></div>
+    </div></div>
+    <div class="coment"><div class="avatar" style="background:#ef6c00">K</div><div>
+      <div class="user">kiara.invest <span>23 sem</span></div>
+      <p>Recibí todo perfecto, pueden comprar 👏</p>
+      <div class="acciones"><span>Responder</span><span>Ver traducción</span><span>Ocultar</span><span>♡ 3</span></div>
+    </div></div>
+    <div class="coment"><div class="avatar" style="background:#00838f">R</div><div>
+      <div class="user">rosesjordao <span>10 sem</span></div>
+      <p>Recibí mis recetas, gracias. ¡Emocionada por hacer las recetas! ❤️</p>
+      <div class="acciones"><span>Responder</span><span>Ver traducción</span><span>Ocultar</span><span>♡ 1</span></div>
+    </div></div>
+  </div>
+
+  <div class="chat">
+    <img class="full" src="assets/asset-22.jpg" alt="Pollo agridulce hecho por una clienta">
+    <div class="bubble">¡¡¡Holaaa, Lu!!!<span class="hora">18:52</span></div>
+    <div class="bubble">Hoy a la noche tenía ganas de hacer algo diferente, e hice ese pollo agridulce que dejaste en el recetario<span class="hora">18:53</span></div>
+    <div class="bubble">¡¡¡Chicaaa, qué delicia quedó!!! Mejor que en un restaurante<span class="hora">18:53</span></div>
+  </div>
+
+  <div class="chat">
+    <img src="assets/asset-23.jpg" alt="Arroz con frijoles hecho por una clienta">
+    <div class="bubble">¡¡¡Dios míooooo!!!<span class="hora">19:48</span></div>
+    <div class="bubble">¿Qué arroz con frijoles es este?<span class="hora">19:49</span></div>
+    <div class="bubble">Invité a mis suegros a comer a casa y decidí probar la receta para innovar<span class="hora">19:49</span></div>
+    <div class="bubble">Rindió muchísimo y se acabó todooo jajajajaja<span class="hora">19:49</span></div>
+  </div>
+
+  <div class="chat">
+    <img src="assets/asset-24.jpg" alt="Torta de banana hecha por una clienta">
+    <div class="bubble">¡Buenas nocheeees!<span class="hora">19:42</span></div>
+    <div class="bubble">Quería pasar a mandarte esta torta de banana increíble que hice<span class="hora">19:42</span></div>
+    <div class="bubble">Hasta me arrepentí porque ahora mi marido la quiere todas las semanas jajajajaja<span class="hora">19:43</span></div>
+    <div class="bubble">¡Quedó divinaaaa! 😋😋😋<span class="hora">19:43</span></div>
+    <div class="bubble verde">¡¡¡Aaaaaaaaaah, qué bueno!!! La semana que viene voy a publicar otro postre increíble en el grupo ❤️❤️<span class="hora">19:44 ✓✓</span></div>
+  </div>
+
+  <div class="chat">
+    <div class="bubble">Holaaa Lurdes<span class="hora">19:46</span></div>
+    <div class="bubble">Ayer fue mi aniversario de 5 años de casada e hice esa receta de risotto que pasaste en el grupo<span class="hora">19:46</span></div>
+    <div class="bubble">¡¡¡Quedó simplemente increíble!!!<span class="hora">19:47</span></div>
+    <div class="bubble">Fue una cena muy especial ❤️❤️<span class="hora">19:47</span></div>
+    <img src="assets/asset-25.jpg" alt="Risotto de aniversario hecho por una clienta">
+  </div>
+</section>
+
+<section class="wrap garantia" style="padding-top:20px">
+  <span class="sello">Garantía de 30 días</span>
+  <h2>Pruébalo sin ningún riesgo</h2>
+  <p>Si por cualquier motivo sientes que Cocina con Lu no es para ti, solo pide tu dinero de vuelta dentro del plazo.</p>
+  <div class="g-grid">
+    <div class="g-item"><b>100% del valor devuelto</b><p>Reembolso completo, sin descuentos</p></div>
+    <div class="g-item"><b>Sin preguntas</b><p>No necesitas justificar nada</p></div>
+    <div class="g-item"><b>Sin burocracia</b><p>Proceso simple y rápido</p></div>
+  </div>
+  <a class="cta btn-shimmer" href="#plan">QUIERO MIS RECETAS AHORA</a>
+</section>
+
+<section class="wrap autora" style="padding-top:20px">
+  <img src="assets/asset-26.jpg" alt="Lurdes Almeida">
+  <h2>Quién creó Cocina con Lu: <span>Lurdes Almeida</span></h2>
+  <p>Lurdes Almeida es chef con 12 años de experiencia y conoce en la práctica la rutina de quien llega cansada del trabajo y todavía tiene que poner una comida rica en la mesa.</p>
+  <p>De esa realidad nació Cocina con Lu. Recetas rápidas, prácticas y deliciosas, creadas para mamás que trabajan fuera y quieren cocinar con variedad y sabor sin pasar horas en la cocina.</p>
+  <p>Hoy, con más de 17.800 personas, Lurdes ya ayudó a miles de personas a volver a disfrutar cocinar, incluso con poco tiempo y una rutina intensa.</p>
+</section>
+
+<section class="wrap faq final" style="padding-top:20px">
+  <h2>Preguntas Frecuentes</h2>
+  <details><summary>¿El acceso es de por vida?</summary><p>Sí. Pagas una única vez y tienes acceso para siempre a todas las recetas, menús y actualizaciones. Sin mensualidad y sin fecha de vencimiento.</p></details>
+  <details><summary>¿Cómo voy a recibir mi acceso?</summary><p>En cuanto se confirma el pago, recibes el acceso inmediatamente por e-mail. Solo tienes que abrirlo y empezar a usarlo.</p></details>
+  <details><summary>¿Funciona para quien no sabe cocinar muy bien?</summary><p>Sí. Las recetas fueron pensadas para ser simples y fáciles de seguir. Con el paso a paso detallado de cada receta, cualquier persona puede hacerlas, incluso sin experiencia en la cocina.</p></details>
+  <details><summary>¿Los ingredientes son fáciles de encontrar?</summary><p>Sí. Todas las recetas usan ingredientes simples, baratos y fáciles de encontrar en cualquier mercado del barrio.</p></details>
+  <details><summary>¿Cuánto tiempo voy a necesitar para preparar las recetas?</summary><p>La mayoría de las recetas quedan listas en menos de 20 minutos. Fueron creadas especialmente para mamás y mujeres con una rutina intensa.</p></details>
+  <details><summary>¿Puedo resolver dudas sobre las recetas?</summary><p>Sí. Tendrás acceso directo al WhatsApp de Lurdes para resolver dudas y recibir orientación personalizada siempre que lo necesites.</p></details>
+  <details><summary>¿Y si no me gusta?</summary><p>Tienes 30 días de garantía total. Si por cualquier motivo sientes que no es para ti, solo pide el reembolso. 100% del valor devuelto, sin preguntas y sin burocracia.</p></details>
+  <details><summary>¿Hay mensualidad?</summary><p>No. Cocina con Lu es un pago único con acceso de por vida. Pagas una vez y tienes todo para siempre.</p></details>
+  <details><summary>¿Para quién es Cocina con Lu?</summary><p>Es ideal para mamás que trabajan fuera y quieren cocinar recetas nuevas y ricas sin pasar horas en la cocina, sin complicarse y sin repetir los mismos platos todos los días.</p></details>
+  <details><summary>¿Cuánto cuesta? ¿Es un pago único?</summary><p>Sí. Es un único plan por solo <b>US$ 12</b>, en un pago único y con acceso de por vida. Sin mensualidad y sin costos extra.</p></details>
+  <div style="height:30px"></div>
+  <a class="cta btn-shimmer" href="#plan">QUIERO MIS RECETAS AHORA</a>
+</section>
+
+<footer>
+  <p class="copy">Copyright 2026 | Cocina con Lu</p>
+  <p>Este sitio no está afiliado a Facebook™, Instagram™, Google™ ni a ninguna otra plataforma mencionada. Los resultados pueden variar de persona a persona.</p>
+  <p>Todos los derechos sobre la obra «Cocina con Lu» están reservados a Cocina con Lu. La reproducción no autorizada constituye una violación de los derechos de autor.</p>
+</footer>
+
+<script>
+(function(){
+  var d=new Date(); d.setDate(d.getDate()+1);
+  var p=function(n){return (n<10?'0':'')+n;};
+  document.getElementById('fecha').textContent=p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear();
+})();
+
+// ── Animações iguais às da página original ──
+(function(){
+  var bar=document.getElementById('progressBar');
+  if(bar){
+    var ticking=false;
+    var update=function(){
+      var total=document.documentElement.scrollHeight-window.innerHeight;
+      bar.style.width=(total>0?Math.min((window.scrollY/total)*100,100):0)+'%';
+      ticking=false;
+    };
+    window.addEventListener('scroll',function(){
+      if(!ticking){requestAnimationFrame(update);ticking=true;}
+    },{passive:true});
+    update();
+  }
+  function initReveal(){
+    document.body.classList.add('anim-ready');
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}
+      });
+    },{threshold:0.10,rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('.card').forEach(function(el,i){
+      el.classList.add('anim-fade-up');
+      if(i>0)el.classList.add('delay-'+Math.min(i,7));
+      io.observe(el);
+    });
+    document.querySelectorAll('.bono').forEach(function(el,i){
+      el.classList.add('anim-scale','delay-'+Math.min((i%3)+1,7));
+      io.observe(el);
+    });
+    document.querySelectorAll('.note,.access-card,.bonos-head').forEach(function(el){
+      el.classList.add('anim-left');io.observe(el);
+    });
+    document.querySelectorAll('.testi-videos h2,.vimeo,.galeria h2,.galeria .lead2').forEach(function(el){
+      el.classList.add('anim-right');io.observe(el);
+    });
+    document.querySelectorAll('.chat').forEach(function(el,i){
+      el.classList.add('anim-fade-up','delay-'+Math.min((i%3)+1,7));
+      io.observe(el);
+    });
+    document.querySelectorAll('.garantia,.autora').forEach(function(el){
+      el.classList.add('anim-zoom');io.observe(el);
+    });
+    document.querySelectorAll('.faq details').forEach(function(el,i){
+      el.classList.add('anim-fade-up','delay-'+Math.min(i+1,7));
+      io.observe(el);
+    });
+    document.querySelectorAll('.check').forEach(function(list){
+      var checkIo=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){e.target.classList.add('animated');checkIo.unobserve(e.target);}
+        });
+      },{threshold:0.15});
+      checkIo.observe(list);
+    });
+  }
+  if('requestIdleCallback' in window){requestIdleCallback(initReveal,{timeout:800});}
+  else{setTimeout(initReveal,200);}
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var target=document.getElementById(a.getAttribute('href').slice(1));
+      if(target){
+        e.preventDefault();
+        window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-30,behavior:'instant'});
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
